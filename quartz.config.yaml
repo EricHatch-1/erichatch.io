@@ -1,0 +1,23 @@
+# Site settings. Starts from Quartz's defaults and lists only what's different.
+# Docs: https://quartz.jzhao.xyz/configuration
+extends: default
+configuration:
+  pageTitle: Eric Hatch
+  # Change to erichatch.io once the custom domain is pointed here.
+  baseUrl: erichatch-1.github.io/erichatch.io
+  analytics: null
+  # Only copy images and files that a published page actually uses.
+  publishAssets: referenced
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+plugins:
+  - source: "@quartz-community/footer"
+    options:
+      links: null
+  - source: "@quartz-community/recent-notes"
+    enabled: true
+  # Turn back on (enabled: true) when switching baseUrl to erichatch.io.
+  - source: "@quartz-community/cname"
+    enabled: false
