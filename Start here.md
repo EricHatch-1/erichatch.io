@@ -10,7 +10,8 @@ This vault is the website. Anything you put in `content/` and sync goes live at 
   - `content/posts/` holds blog posts.
   - `content/projects/` holds project pages.
   - `content/attachments/` holds images. Only images a published page uses get copied to the site.
-- `notes/` and `templates/` never publish.
+- `templates/` never publishes.
+- This repo is public on GitHub, so anything in this vault can be read there, drafts included. Keep private notes in a separate vault.
 - A note with `draft: true` at the top stays off the site even inside `content/`. New posts from the templates start as drafts. Delete that line or set it to `false` to publish.
 - Each sync (a git push) rebuilds the site automatically. It's usually live a minute or two later.
 
