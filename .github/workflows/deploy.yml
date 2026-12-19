@@ -26,6 +26,8 @@ jobs:
           directory: content
 
   deploy:
+    # Manual dispatch can select other refs; those builds must not publish.
+    if: ${{ github.ref == 'refs/heads/main' }}
     needs: build
     environment:
       name: github-pages
