@@ -1,0 +1,17 @@
+# Check a built site locally
+
+After building Quartz to a fresh output directory, run:
+
+```sh
+python3 scripts/check-pages.py /path/to/the/built/site
+```
+
+This checks same-host links and assets referenced in HTML at the GitHub Pages
+project URL, includes clean Quartz paths, and flags the known example draft if
+it was rendered. It does not fetch offsite links, parse scripts or CSS, check
+anchors, make a private-content determination, or deploy.
+
+Run the small fixture suite with `python3 scripts/test-check-pages.py`. After
+an approved custom-domain cutover, pass `--base https://erichatch.io/` against
+the corresponding build. Review all intended public content independently;
+even a draft in this public Git repository is visible as source.
