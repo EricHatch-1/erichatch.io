@@ -1,5 +1,6 @@
 ---
 title: About
+description: Why I build things at the intersection of software, coastal data, and small-scale fabrication.
 ---
 
 I’m Eric Hatch. I like projects that make me move between a workbench, a screen, and the real world. An idea is more interesting to me when I can make a rough version, take it outside, and find out where I was wrong.
