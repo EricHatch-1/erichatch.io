@@ -1,0 +1,13 @@
+@use "./variables.scss" as *;
+
+// Keep the reading surface inside the visible client width, including scrollbars.
+html {
+  width: 100%;
+}
+
+// The tablet layout includes 1200px; the default non-desktop gutter does not.
+@media all and ($tablet) {
+  .page > #quartz-body {
+    padding-inline: 1rem;
+  }
+}
