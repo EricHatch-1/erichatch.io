@@ -18,6 +18,10 @@ plugins:
       links: null
   - source: "@quartz-community/recent-notes"
     enabled: true
+  # Keep editorial metadata in frontmatter and SEO; do not interrupt readers.
+  - source: "@quartz-community/note-properties"
+    options:
+      hidePropertiesView: true
   # GitHub Pages ignores artifact CNAME files for custom Actions deployments.
   # Configure the custom domain in Pages settings; keep this plugin disabled.
   - source: "@quartz-community/cname"
