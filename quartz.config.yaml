@@ -16,8 +16,14 @@ plugins:
   - source: "@quartz-community/footer"
     options:
       links: null
+  # Use the generated folder listing as the single index; keep folder counts out of the reader UI.
+  - source: "@quartz-community/folder-page"
+    options:
+      showFolderCount: false
   - source: "@quartz-community/recent-notes"
     enabled: true
+    options:
+      hideFolderPages: true
   # Keep editorial metadata in frontmatter and SEO; do not interrupt readers.
   - source: "@quartz-community/note-properties"
     options:
