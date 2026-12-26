@@ -11,3 +11,9 @@ html {
     padding-inline: 1rem;
   }
 }
+
+// Prose links remain identifiable without relying on color or a subtle tint.
+.page article a:not(.tag-link):not(:has(> img)) {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}

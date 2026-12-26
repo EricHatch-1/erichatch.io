@@ -27,3 +27,13 @@ Open http://127.0.0.1:8000/erichatch.io/ on the same computer. Use `--root`
 only for a build configured for the custom domain root. Stop with Ctrl-C.
 A local preview does not prove hosted redirects, certificate or DNS behavior.
 Run the route fixture checks with `python3 scripts/test-preview-pages.py`.
+
+## Reading palette check
+
+Run `python3 scripts/check-theme-contrast.py /path/to/the/built/site`
+to check the emitted light/dark foreground palette on the plain reading surface
+and the actual alpha-composited internal-link tint. This is a static ratio
+guard for the named colors (4.5:1 target), not a full accessibility or browser
+layout test. It does not prove computed styles, states, zoom, focus, keyboard
+behavior, color vision accessibility, or WCAG conformance. Run its five
+fixture tests with `python3 scripts/test-check-theme-contrast.py`.

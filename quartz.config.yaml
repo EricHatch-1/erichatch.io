@@ -6,6 +6,15 @@ configuration:
   # Change to erichatch.io once the custom domain is pointed here.
   baseUrl: erichatch-1.github.io/erichatch.io
   analytics: null
+  # Maintain text contrast on both the reading surface and tinted internal links.
+  theme:
+    colors:
+      lightMode:
+        gray: "#626262"
+        tertiary: "#476960"
+      darkMode:
+        gray: "#9b9b9b"
+        secondary: "#89a6b8"
   # Only copy images and files that a published page actually uses.
   publishAssets: referenced
   ignorePatterns:
